@@ -1,0 +1,13 @@
+Django
+djangorestframework
+djangorestframework-simplejwt
+psycopg2-binary
+python-decouple
+Pillow
+django-cors-headers
+elasticsearch
+elasticsearch-dsl
+django-elasticsearch-dsl
+django-elasticsearch-dsl-drf
+django-filter
+gunicorn
